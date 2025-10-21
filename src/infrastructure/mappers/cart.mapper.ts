@@ -1,7 +1,7 @@
 import { Cart as PrismaCart, CartItem as PrismaCartItem } from '@prisma/client';
-import { Cart } from '../../../domain/entities/cart';
-import { CartItem } from '../../../domain/entities/cartItem';
-import { Id } from '../../../domain/value-objects/id';
+import { Cart } from '../../domain/entities/cart';
+import { CartItem } from '../../domain/entities/cartItem';
+import { Id } from '../../domain/value-objects/id';
 
 type PrismaCartWithItems = PrismaCart & {
   items?: PrismaCartItem[];

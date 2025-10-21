@@ -1,8 +1,8 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { IOrderRepository } from '../../domain/repository/order.repository';
-import { Order } from '../../domain/entities/order';
-import { OrderMapper } from '../prisma/mappers/order.mapper';
+import { PrismaService } from '../../database/prisma/prisma.service';
+import { IOrderRepository } from '../../../domain/repository/order.irepository';
+import { Order } from '../../../domain/entities/order';
+import { OrderMapper } from '../../mappers/order.mapper';
 
 @Injectable()
 export class PrismaOrderRepository implements IOrderRepository {

@@ -8,7 +8,7 @@ export class PrismaService
 {
   async onModuleInit() {
     await this.$connect();
-    console.log('✅ Connected to SQL Server');
+    console.log('Connected to SQL Server');
   }
   async onModuleDestroy() {
     await this.$disconnect();

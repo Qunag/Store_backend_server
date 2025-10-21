@@ -1,7 +1,7 @@
 import { Product as PrismaProduct } from '@prisma/client';
-import { Product } from '../../../domain/entities/product';
-import { Money } from '../../../domain/value-objects/money';
-import { Id } from '../../../domain/value-objects/id';
+import { Product } from '../../domain/entities/product';
+import { Money } from '../../domain/value-objects/money';
+import { Id } from '../../domain/value-objects/id';
 
 export class ProductMapper {
   static toDomain(prismaProduct: PrismaProduct): Product {

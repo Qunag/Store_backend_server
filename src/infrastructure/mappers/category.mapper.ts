@@ -1,6 +1,6 @@
 import { Category as PrismaCategory } from '@prisma/client';
-import { Category } from '../../../domain/entities/category';
-import { Id } from '../../../domain/value-objects/id';
+import { Category } from '../../domain/entities/category';
+import { Id } from '../../domain/value-objects/id';
 
 export class CategoryMapper {
   static toDomain(prismaCategory: PrismaCategory): Category {

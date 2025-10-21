@@ -3,7 +3,7 @@ import { PrismaClient } from '@prisma/client';
 const prisma = new PrismaClient();
 
 async function main() {
-  console.log('🌱 Starting database seeding...');
+  console.log('Starting database seeding...');
 
   // Clean existing data
   await prisma.cartItem.deleteMany();
@@ -15,7 +15,7 @@ async function main() {
   await prisma.user.deleteMany();
 
   // Create Categories
-  console.log('📁 Creating categories...');
+  console.log('Creating categories...');
   const electronics = await prisma.category.create({
     data: {
       name: 'Electronics',
@@ -55,7 +55,7 @@ async function main() {
   });
 
   // Create Products
-  console.log('📚 Creating products...');
+  console.log('Creating products...');
   const product1 = await prisma.product.create({
     data: {
       name: 'TypeScript Handbook',
@@ -97,7 +97,7 @@ async function main() {
   });
 
   // Create Cart for regular user
-  console.log('🛒 Creating cart...');
+  console.log('Creating cart...');
   const userCart = await prisma.cart.create({
     data: {
       userId: regularUser.id,
@@ -122,7 +122,7 @@ async function main() {
   });
 
   // Create sample order
-  console.log('📦 Creating sample order...');
+  console.log('Creating sample order...');
   const sampleOrder = await prisma.order.create({
     data: {
       userId: regularUser.id,
@@ -151,8 +151,8 @@ async function main() {
     },
   });
 
-  console.log('✅ Database seeding completed successfully!');
-  console.log('\n📊 Summary:');
+  console.log('Database seeding completed successfully!');
+  console.log('\nSummary:');
   console.log(`- Categories: 3`);
   console.log(`- Users: 2 (1 admin, 1 regular)`);
   console.log(`- Products: 4`);

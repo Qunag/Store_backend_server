@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { ICartRepository } from '../../domain/repository/cart.repository';
-import { Cart } from '../../domain/entities/cart';
-import { CartItem } from '../../domain/entities/cartItem';
-import { CartMapper } from '../prisma/mappers/cart.mapper';
+import { PrismaService } from '../../database/prisma/prisma.service';
+import { ICartRepository } from '../../../domain/repository/cart.irepository';
+import { Cart } from '../../../domain/entities/cart';
+import { CartItem } from '../../../domain/entities/cartItem';
+import { CartMapper } from '../../mappers/cart.mapper';
 
 @Injectable()
 export class PrismaCartRepository implements ICartRepository {

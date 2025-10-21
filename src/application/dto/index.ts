@@ -14,5 +14,5 @@ export * from './order.dto';
 export * from './cart.dto';
 
 // Shared DTOs
-export * from './shared/pagination.dto';
-export * from './shared/response.dto';
+export * from '../../shared/helper/pagination.dto';
+export * from '../../shared/shared/response.dto';

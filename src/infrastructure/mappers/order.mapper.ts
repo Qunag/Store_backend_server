@@ -2,10 +2,10 @@ import {
   Order as PrismaOrder,
   OrderItem as PrismaOrderItem,
 } from '@prisma/client';
-import { Order, OrderStatus } from '../../../domain/entities/order';
-import { OrderItem } from '../../../domain/entities/orderItem';
-import { Money } from '../../../domain/value-objects/money';
-import { Id } from '../../../domain/value-objects/id';
+import { Order, OrderStatus } from '../../domain/entities/order';
+import { OrderItem } from '../../domain/entities/orderItem';
+import { Money } from '../../domain/value-objects/money';
+import { Id } from '../../domain/value-objects/id';
 
 type PrismaOrderWithItems = PrismaOrder & {
   items?: PrismaOrderItem[];

@@ -1,8 +1,8 @@
 import { Injectable } from '@nestjs/common';
-import { PrismaService } from '../prisma/prisma.service';
-import { ICategoryRepository } from '../../domain/repository/category.repository';
-import { Category } from '../../domain/entities/category';
-import { CategoryMapper } from '../prisma/mappers/category.mapper';
+import { PrismaService } from '../../database/prisma/prisma.service';
+import { ICategoryRepository } from '../../../domain/repository/category.irepository';
+import { Category } from '../../../domain/entities/category';
+import { CategoryMapper } from '../../mappers/category.mapper';
 
 @Injectable()
 export class PrismaCategoryRepository implements ICategoryRepository {

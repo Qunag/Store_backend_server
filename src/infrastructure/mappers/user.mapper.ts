@@ -1,6 +1,6 @@
 import { User as PrismaUser } from '@prisma/client';
-import { User, Role } from '../../../domain/entities/user';
-import { Id } from '../../../domain/value-objects/id';
+import { User, Role } from '../../domain/entities/user';
+import { Id } from '../../domain/value-objects/id';
 
 export class UserMapper {
   static toDomain(prismaUser: PrismaUser): User {

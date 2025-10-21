@@ -1,5 +1,5 @@
 import { Cart } from '../entities/cart';
-import { IBaseRepository } from './base.repository';
+import { IBaseRepository } from './base.irepository';
 
 export interface ICartRepository extends IBaseRepository<Cart> {
   findByUserId(userId: string): Promise<Cart | null>;
